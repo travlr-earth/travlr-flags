@@ -16,10 +16,10 @@
 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). You may share and adapt the flags, including commercially, if you:
 
 1. credit TRAVLR,
-2. link to the flag's page on travlr.earth (see `data/manifest.csv`), and
+2. link to the flag's page on travlr.earth (see `data/manifest.csv`) and to the licence, and
 3. release your adaptations under the same licence.
 
-Suggested credit: `Flag: <a href="https://www.travlr.earth">TRAVLR</a>`, linking to the country page.
+Suggested credit: `<a href="https://www.travlr.earth/explore/country/france">Flag of France by TRAVLR</a>, <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>`, with the link to that flag's page.
 
 ## Notes
 
