@@ -26,3 +26,7 @@ Suggested credit: `<a href="https://www.travlr.earth/explore/country/france">Fla
 - These are TRAVLR's own drawings, except `ic` (Canary Islands) and `tk` (Tokelau), which are rendered from public domain Wikimedia Commons SVGs.
 - Some territories use the flag of the state they belong to: `bq` (Netherlands), `sj` (Norway), and `gf`, `gp` and `re` (France).
 - Flags are decorative illustrations, not official reproductions.
+
+## TRAVLR name and logo
+
+The TRAVLR name, wordmark and icons used on this gallery are trade marks of TRAVLR. They are not covered by the CC BY-SA 4.0 licence of this repository.
