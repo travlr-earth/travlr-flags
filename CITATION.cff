@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these assets, please credit TRAVLR and link to the matching page on travlr.earth."
+title: "travlr-flags: Simplified country flags by TRAVLR"
+type: dataset
+authors:
+  - name: "TRAVLR"
+    website: "https://www.travlr.earth"
+license: CC-BY-SA-4.0
+repository-code: "https://github.com/travlr-earth/travlr-flags"
+url: "https://travlr-earth.github.io/travlr-flags/"

@@ -1,5 +1,7 @@
 # travlr-flags
 
+**[Browse the gallery](https://travlr-earth.github.io/travlr-flags/)** · [TRAVLR](https://www.travlr.earth) · Licence: [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
 248 country and territory flags in one simplified style, 384 by 256 pixels (WebP). Each flag links to its page on [TRAVLR](https://www.travlr.earth).
 
 ## Contents
